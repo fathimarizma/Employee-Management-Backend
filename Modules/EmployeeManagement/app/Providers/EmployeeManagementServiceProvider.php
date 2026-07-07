@@ -3,8 +3,8 @@
 namespace Modules\EmployeeManagement\app\Providers;
 
 use Illuminate\Support\ServiceProvider;
-use Modules\EmployeeManagement\app\Repositories\EmployeeRepository;
-use Modules\EmployeeManagement\app\Repositories\EmployeeRepositoryInterface;
+use Modules\EmployeeManagement\Repositories\EmployeeRepository;
+use Modules\EmployeeManagement\Repositories\EmployeeRepositoryInterface;
 
 /**
  * EmployeeManagementServiceProvider

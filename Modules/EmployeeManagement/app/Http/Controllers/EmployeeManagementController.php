@@ -7,8 +7,8 @@ use Illuminate\Http\JsonResponse;
 use Illuminate\Http\Request;
 use Modules\EmployeeManagement\app\Http\Requests\StoreEmployeeRequest;
 use Modules\EmployeeManagement\app\Http\Requests\UpdateEmployeeRequest;
-use Modules\EmployeeManagement\app\Http\Resources\EmployeeResource;
-use Modules\EmployeeManagement\app\Repositories\EmployeeRepositoryInterface;
+use Modules\EmployeeManagement\app\Resources\EmployeeResource;
+use Modules\EmployeeManagement\Repositories\EmployeeRepositoryInterface;
 
 
 class EmployeeManagementController extends Controller
